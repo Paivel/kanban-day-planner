@@ -1,6 +1,6 @@
 # Kanban Day Planner
 
-*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks.*
+*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks. To start a notebook, download the whole vault: besides this plugin it brings the templates, the other plugins and their settings. The plugin then updates from the Community Plugins directory. Install it on its own only if you do not need the rest of the notebook.*
 
 Turns one board of the [Kanban](https://github.com/community-archive/obsidian-kanban) plugin into a day planner. Formerly *Kanban Planner Custom*, written for the *Chemistry Lab Notebook for Obsidian* vault; it works with any board of the Kanban plugin.
 
